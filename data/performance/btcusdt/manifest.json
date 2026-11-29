@@ -2,8 +2,8 @@
   "schema_version": 2,
   "symbol": "BTCUSDT",
   "image_format": "webp",
-  "generated_at": "2026-11-22T00:00:10Z",
-  "week_count": 32,
+  "generated_at": "2026-11-29T00:00:10Z",
+  "week_count": 33,
   "weeks": [
     {
       "id": "20260405",
@@ -6615,6 +6615,200 @@
               "15m RSI7 (+0.82%)"
             ],
             "b_divergences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261129",
+      "symbol": "BTCUSDT",
+      "week_end_utc": "2026-11-29T00:00:00Z",
+      "week_start_utc": "2026-11-22T00:00:00Z",
+      "published_at": "2026-11-29T00:00:10Z",
+      "year": 2026,
+      "month": 11,
+      "month_key": "2026-11",
+      "image": "images/20261129.webp",
+      "image_alt": "BTCUSDT weekly performance chart for the week ending 2026-11-29",
+      "range": {
+        "low_time_utc": "2026-11-25T12:00:00Z",
+        "low": 57256.5,
+        "high_time_utc": "2026-11-23T12:00:00Z",
+        "high": 64572.8,
+        "change_pct": 12.78,
+        "x10_pct": 127.78
+      },
+      "range_divergences": {
+        "bullish": [
+          "1h RSI7 (+1.90%)",
+          "30m RSI14 (+1.40%)",
+          "30m RSI7 (+1.40%)"
+        ],
+        "bearish": [
+          "15m RSI14 (-1.59%)",
+          "15m RSI7 (-1.59%)",
+          "5m RSI14 (-1.04%)",
+          "5m RSI7 (-1.04%)"
+        ]
+      },
+      "top_moves": [
+        {
+          "rank": 1,
+          "direction": "Same as 7D Range",
+          "change_pct": 12.78,
+          "x10_pct": 127.78,
+          "same_as_range": true,
+          "start": null,
+          "end": null,
+          "a_divergences": [],
+          "b_divergences": []
+        },
+        {
+          "rank": 2,
+          "direction": "Low→High",
+          "change_pct": 7.59,
+          "x10_pct": 75.92,
+          "same_as_range": false,
+          "start": {
+            "time_utc": "2026-11-25T12:00:00Z",
+            "kind": "low",
+            "price": 57256.5
+          },
+          "end": {
+            "time_utc": "2026-11-26T00:00:00Z",
+            "kind": "high",
+            "price": 61603.3
+          },
+          "a_divergences": [],
+          "b_divergences": []
+        }
+      ],
+      "raw_summary": "[div_daily] inserted rows: 43\n\n== 7일 최저/최고 피크 ==\n- 최저점: 2026-11-25T12:00:00Z  low=57256.50\n- 최고점: 2026-11-23T12:00:00Z high=64572.80\n- 퍼센트 차이: +12.78%  |  (x10) 수익률: +127.78%\n- Note: (%) = stop-loss / % is low-based\n- 최저점 공유 bullish 다이버전스: 1h RSI7 (+1.90%), 30m RSI14 (+1.40%), 30m RSI7 (+1.40%)\n- 최고점 공유 bearish 다이버전스: 15m RSI14 (-1.59%), 15m RSI7 (-1.59%), 5m RSI14 (-1.04%), 5m RSI7 (-1.04%)\n\n== (4H) 피크→다음 피크 (좌/우 5개 비교) TOP 3 ==\n[1] 7일 최저/최고 피크 와 같음\n[2] Low→High: +7.59% | (x10) 수익률: +75.92%\n  - A: 2026-11-25T12:00:00Z  low=57256.50\n  - B: 2026-11-26T00:00:00Z  high=61603.30\n  - Low 공유 bullish 다이버전스: 1h RSI7 (+1.90%), 30m RSI14 (+1.40%), 30m RSI7 (+1.40%)\n  - High 공유 bearish 다이버전스: 30m RSI7 (-1.75%)\n\n[telegram] sent (image + caption chunk1)\n[insight-archive] saved weekly best BTCUSDT_20261129 (delete after 2026-12-14T00:00:00+00:00)\n[insight] sent\n\n[stderr]\n/root/BINANCE/best_win.py:402: FutureWarning: The behavior of DatetimeProperties.to_pydatetime is deprecated, in a future version this will return a Series containing python datetime objects instead of an ndarray. To retain the old behavior, call `np.array` on the result\n  xs = mdates.date2num(pd.to_datetime(df[\"open_time\"], utc=True).dt.to_pydatetime())",
+      "headline": "7D Range +12.78% (x10 +127.78%)",
+      "trailing_30d": {
+        "window_days": 30,
+        "interval": "12H",
+        "window_start_utc": "2026-10-30T00:00:00Z",
+        "window_end_utc": "2026-11-29T00:00:00Z",
+        "image": "images/trailing_30d/20261129.webp",
+        "image_alt": "BTCUSDT previous 30 days best chart ending 2026-11-29",
+        "headline": "High→Low +47.28% (x10 +472.75%)",
+        "divergence_status": "available",
+        "range": {
+          "low_time_utc": "2026-11-21T00:00:00Z",
+          "low": 55126.7,
+          "high_time_utc": "2026-11-04T12:00:00Z",
+          "high": 81188.0,
+          "change_pct": 47.27527677151,
+          "x10_pct": 472.7527677151
+        },
+        "range_divergences": {
+          "bullish": [
+            "4h RSI14 (+5.15%)",
+            "4h RSI7 (+5.15%)",
+            "12h RSI14 (+9.35%)",
+            "12h RSI7 (+9.35%)",
+            "30m RSI14 (+3.98%)",
+            "30m RSI7 (+3.98%)",
+            "15m RSI14 (+2.67%)",
+            "15m RSI7 (+2.67%)",
+            "5m RSI14 (+1.58%)",
+            "5m RSI7 (+1.58%)"
+          ],
+          "bearish": []
+        },
+        "top_moves": [
+          {
+            "rank": 1,
+            "direction": "Low→High",
+            "change_pct": 17.13525387879196,
+            "x10_pct": 171.3525387879196,
+            "same_as_range": false,
+            "start": {
+              "time_utc": "2026-11-21T00:00:00Z",
+              "kind": "low",
+              "price": 55126.7
+            },
+            "end": {
+              "time_utc": "2026-11-23T12:00:00Z",
+              "kind": "high",
+              "price": 64572.8
+            },
+            "a_divergences": [
+              "4h RSI14 (+5.15%)",
+              "4h RSI7 (+5.15%)",
+              "12h RSI14 (+9.35%)",
+              "12h RSI7 (+9.35%)",
+              "30m RSI14 (+3.98%)",
+              "30m RSI7 (+3.98%)",
+              "15m RSI14 (+2.67%)",
+              "15m RSI7 (+2.67%)",
+              "5m RSI14 (+1.58%)",
+              "5m RSI7 (+1.58%)"
+            ],
+            "b_divergences": [
+              "15m RSI14 (-1.59%)",
+              "15m RSI7 (-1.59%)",
+              "5m RSI14 (-1.04%)",
+              "5m RSI7 (-1.04%)"
+            ]
+          },
+          {
+            "rank": 2,
+            "direction": "High→Low",
+            "change_pct": 12.778112528708535,
+            "x10_pct": 127.78112528708535,
+            "same_as_range": false,
+            "start": {
+              "time_utc": "2026-11-23T12:00:00Z",
+              "kind": "high",
+              "price": 64572.8
+            },
+            "end": {
+              "time_utc": "2026-11-25T12:00:00Z",
+              "kind": "low",
+              "price": 57256.5
+            },
+            "a_divergences": [
+              "15m RSI14 (-1.59%)",
+              "15m RSI7 (-1.59%)",
+              "5m RSI14 (-1.04%)",
+              "5m RSI7 (-1.04%)"
+            ],
+            "b_divergences": [
+              "1h RSI7 (+1.90%)",
+              "30m RSI14 (+1.40%)",
+              "30m RSI7 (+1.40%)"
+            ]
+          },
+          {
+            "rank": 3,
+            "direction": "Low→High",
+            "change_pct": 8.646005257045054,
+            "x10_pct": 86.46005257045054,
+            "same_as_range": false,
+            "start": {
+              "time_utc": "2026-11-25T12:00:00Z",
+              "kind": "low",
+              "price": 57256.5
+            },
+            "end": {
+              "time_utc": "2026-11-27T00:00:00Z",
+              "kind": "high",
+              "price": 62206.9
+            },
+            "a_divergences": [
+              "1h RSI7 (+1.90%)",
+              "30m RSI14 (+1.40%)",
+              "30m RSI7 (+1.40%)"
+            ],
+            "b_divergences": [
+              "15m RSI7 (-0.64%)",
+              "30m RSI14 (-0.75%)",
+              "30m RSI7 (-0.75%)",
+              "5m RSI14 (-0.41%)",
+              "5m RSI7 (-0.41%)"
+            ]
           }
         ]
       }
